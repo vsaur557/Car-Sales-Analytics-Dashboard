@@ -130,13 +130,13 @@ Performed multiple preprocessing steps including:
 - Some companies contributed significantly more to total revenue share
   
 ## 📷 Dashboard Screenshots
-## 📷 Dashboard Screenshots
 
 ### Overview Dashboard
-![Overview Dashboard](https://github.com/vsaur557/Car-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-05-16%20151925(1).png?raw=true)
+![Overview Dashboard](https://raw.githubusercontent.com/vsaur557/Car-Sales-Analytics-Dashboard/main/Screenshot%202026-05-16%20151925(2).png)
 
 ### Details Dashboard
-![Details Dashboard](https://github.com/vsaur557/Car-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-05-16%20151951(1).png?raw=true)
+![Details Dashboard](https://raw.githubusercontent.com/vsaur557/Car-Sales-Analytics-Dashboard/main/Screenshot%202026-05-16%20151951(2).png)
+
 ### Overview Dashboard
 - KPI cards for sales overview  
 - Weekly trend analysis  
