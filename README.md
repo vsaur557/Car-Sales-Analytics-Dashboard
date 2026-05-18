@@ -131,12 +131,13 @@ Performed multiple preprocessing steps including:
   
 ## 📷 Dashboard Screenshots
 
+## 📷 Dashboard Screenshots
+
 ### Overview Dashboard
-![Overview Dashboard](https://raw.githubusercontent.com/vsaur557/Car-Sales-Analytics-Dashboard/main/Screenshot%202026-05-16%20151925(2).png)
+![Overview Dashboard](https://github.com/vsaur557/Car-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-05-16%20151925(2).png)
 
 ### Details Dashboard
-![Details Dashboard](https://raw.githubusercontent.com/vsaur557/Car-Sales-Analytics-Dashboard/main/Screenshot%202026-05-16%20151951(2).png)
-
+![Details Dashboard](https://github.com/vsaur557/Car-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-05-16%20151951(2).png)
 ### Overview Dashboard
 - KPI cards for sales overview  
 - Weekly trend analysis  
